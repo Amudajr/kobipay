@@ -1,17 +1,44 @@
-# kobi_pay
+📱 kobi_pay
 
-A new Flutter project.
+A modern Flutter finance/transactions app with an intuitive UI for tracking expenses, analyzing categories with charts, and managing transaction details.
 
-## Getting Started
+✨ Features
 
-This project is a starting point for a Flutter application.
+💳 Transactions Overview
+View all transactions with filters (All, This Month, Last Month).
 
-A few resources to get you started if this is your first Flutter project:
+📊 Donut Chart Visualization
+Built using fl_chart
+ to display spending by category.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+🗂 Categorized Expenses
+Transactions grouped by category with dynamic colors and amounts.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# kobipay
+🌍 Internationalization Ready
+Powered by intl
+ for currency/locale formatting.
+
+⚡ State Management
+Clean and reactive app state management with flutter_riverpod
+.
+
+🎨 Custom UI Components
+
+Animated transaction cards
+
+Custom donut chart (NetflixDonutChart)
+
+Category filters
+
+🛠 Dependencies
+
+flutter_riverpod
+ — simple, scalable state management
+
+fl_chart
+ — charts & visualizations
+
+intl
+ — date and number formatting
+
+
