@@ -1,0 +1,65 @@
+[
+{
+"id": "t1",
+"merchantName": "Netflix",
+"amount": -17.99,
+"date": "2025-10-01T20:24:00",
+"paymentMethod": "Visa **** 4242",
+"status": "Completed",
+"category": "Subscription"
+},
+{
+"id": "t2",
+"merchantName": "Netflix",
+"amount": -32.45,
+"date": "2025-09-30T10:54:00",
+"paymentMethod": "Mastercard **** 1234",
+"status": "Completed",
+"category": "Subscription"
+},
+{
+"id": "t3",
+"merchantName": "Netflix",
+"amount": -23.56,
+"date": "2025-10-02T17:04:00",
+"paymentMethod": "Apple Pay",
+"status": "Completed",
+"category": "Subscription"
+},
+{
+"id": "t4",
+"merchantName": "Netflix Addon",
+"amount": -45.00,
+"date": "2025-09-20T09:30:00",
+"paymentMethod": "Visa **** 4242",
+"status": "Completed",
+"category": "Addon"
+},
+{
+"id": "t5",
+"merchantName": "Netflix",
+"amount": 15.00,
+"date": "2025-09-25T12:00:00",
+"paymentMethod": "Refund",
+"status": "Refunded",
+"category": "Refund"
+},
+{
+"id": "t6",
+"merchantName": "Netflix Maintenance",
+"amount": -55.00,
+"date": "2025-10-20T09:30:00",
+"paymentMethod": "Visa **** 4242",
+"status": "Completed",
+"category": "Maintenance"
+},
+{
+"id": "t6",
+"merchantName": "Netflix Maintenance",
+"amount": -34.00,
+"date": "2025-09-20T09:30:00",
+"paymentMethod": "Visa **** 4242",
+"status": "Refunded",
+"category": "Maintenance"
+}
+]
